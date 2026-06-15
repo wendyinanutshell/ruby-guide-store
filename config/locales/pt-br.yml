@@ -1,0 +1,5 @@
+pt-br:
+  hello: "Olá, mundo"
+  products:
+    index:
+      title: "Produtos"
